@@ -5,6 +5,9 @@ to RedAmon or improve one. You do not need anyone's permission to start: you wor
 fork and open a pull request. An administrator of this repository reviews it, merges it and
 releases it; nothing you push can reach a RedAmon installation without that.
 
+This repository takes **Sandboxed** plugins only: code that runs isolated from RedAmon and reaches it
+through the Gateway.
+
 Maintainers with write access follow the README instead ("Adding a plugin (maintainers)" and
 "Merging a contributed plugin").
 

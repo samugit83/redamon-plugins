@@ -4,7 +4,9 @@ The plugins of [RedAmon](https://github.com/samugit83/redamon), each in its own 
 tools and workflows that release them. RedAmon itself holds the plugin **platform** (the Plugin
 Runner, the Gateway, the Plugin Manager and the screens that review what a plugin proposes); this
 repository holds the plugin **code**. Nothing here runs until an administrator installs a plugin
-from the Plugins page of a RedAmon instance.
+from the Plugins page of a RedAmon instance. Every plugin here is **Sandboxed** and **Public**: it runs
+isolated from RedAmon, and anyone can install it. RedAmon's other types of plugin have release
+repositories of their own ([Plugins](https://github.com/samugit83/redamon/wiki/Plugins#the-four-types-of-plugin)).
 
 **Want to add a plugin or improve one?** You do not need write access: fork this repository,
 build and test in your fork, and open a pull request. An administrator reviews, merges and
